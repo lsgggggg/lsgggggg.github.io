@@ -774,29 +774,29 @@ html[lang='zh-CN'] .section-header h2 { font-size: 18px; letter-spacing: .16em; 
             </div>
         </div>
 
-        <!-- CUMCM 2025 (NIPT) -->
+        <!-- NIPT research project -->
         <div class="card">
             <div class="card-header">
                 <div class="card-title-group">
                     <div>
-                        <div class="card-title" data-zh="2025 全国大学生数学建模竞赛（国赛）C 题 · NIPT 时点选择与胎儿异常判定" data-en="2025 China Undergraduate Mathematical Contest in Modeling (CUMCM) Problem C · NIPT Timing Selection &amp; Fetal Abnormality Determination">2025 全国大学生数学建模竞赛（国赛）C 题 · NIPT 时点选择与胎儿异常判定</div>
+                        <div class="card-title" data-zh="无创产前检测（NIPT）时点优化与女胎异常判定研究" data-en="Research on Non-Invasive Prenatal Testing (NIPT) Testing Timing Optimization and Female Fetal Abnormality Detection">无创产前检测（NIPT）时点优化与女胎异常判定研究</div>
                         <div class="card-subtitle" data-zh="队长" data-en="Team Leader">队长</div>
                     </div>
                 </div>
-                <span class="card-date">2025.09 – 2025.10</span>
+                <span class="card-date">2024.09 – 2024.10</span>
             </div>
             <div class="card-body">
                 <div data-lang="zh">
-                    <p><strong>关系建模与显著性检验：</strong>针对无创产前检测（NIPT）"检测时点选择与胎儿异常判定"问题，面向某地区孕妇母血游离 DNA 测序数据，首先就男胎 Y 染色体浓度与孕周、孕妇 BMI 等指标的关联展开建模。设计图注意力网络（GAT）刻画样本间的非线性依赖结构，并以重构、约束、多样性与特异性多项加权的复合损失约束训练，结合显著性检验定量验证 Y 染色体浓度随孕周上升、其达标时点随 BMI 升高而延迟的关系特性。</p>
-                    <p><strong>强化学习驱动的检测时点优化：</strong>将"为不同 BMI 人群确定最佳 NIPT 时点"建模为序贯决策问题，构建基于近端策略优化（PPO）的 Actor-Critic 强化学习框架，以孕妇 BMI 为状态、候选检测时点为动作、综合早/中/晚期治疗窗口风险与达标概率的代价函数为奖励，在风险最小化目标下同时输出 BMI 分组方案与各组推荐时点；问题三进一步将测序读段比例、检测误差等噪声纳入状态与奖励，配合 ReduceLROnPlateau 学习率调度提升策略稳健性，得到对检测误差更鲁棒的分组与时点结果。</p>
+                    <p><strong>关系建模与显著性检验：</strong>围绕无创产前检测（NIPT）的时点优化与女胎异常判定，面向某地区孕妇母血游离 DNA 测序数据，首先就男胎 Y 染色体浓度与孕周、孕妇 BMI 等指标的关联展开建模。设计图注意力网络（GAT）刻画样本间的非线性依赖结构，并以重构、约束、多样性与特异性多项加权的复合损失约束训练，结合显著性检验定量验证 Y 染色体浓度随孕周上升、其达标时点随 BMI 升高而延迟的关系特性。</p>
+                    <p><strong>强化学习驱动的检测时点优化：</strong>将"为不同 BMI 人群确定最佳 NIPT 时点"建模为序贯决策问题，构建基于近端策略优化（PPO）的 Actor-Critic 强化学习框架，以孕妇 BMI 为状态、候选检测时点为动作、综合早/中/晚期治疗窗口风险与达标概率的代价函数为奖励，在风险最小化目标下同时输出 BMI 分组方案与各组推荐时点。研究进一步将测序读段比例、检测误差等噪声纳入状态与奖励，配合 ReduceLROnPlateau 学习率调度提升策略稳健性，得到对检测误差更鲁棒的分组与时点结果。</p>
                     <p><strong>集成学习女胎异常判定：</strong>针对女胎不携带 Y 染色体、需依赖非整倍体判定的难点，以 13/18/21/X 号染色体 Z 值、GC 含量、读段比例及 BMI 等为特征构建 LightGBM 集成判别模型；针对异常样本稀缺导致的类别极度不平衡，引入 SMOTE 过采样与 Focal Loss 重加权，并以 0.15 为判定阈值对 21/18/13 三体异常进行多分类判别，最终以 ROC 曲线等指标评估判定性能。</p>
-                    <p><a href="cumcm-2025.pdf" target="_blank" class="github-link"><i class="fas fa-file-pdf"></i> 查看参赛论文 (PDF)</a></p>
+                    <p><a href="cumcm-2025.pdf" target="_blank" class="github-link"><i class="fas fa-file-pdf"></i> 查看项目论文 (PDF)</a></p>
                 </div>
                 <div data-lang="en" style="display:none;">
-                    <p><strong>Relationship Modeling &amp; Significance Testing:</strong> Targeting the NIPT "detection-timing selection and fetal abnormality determination" problem on regional maternal cell-free DNA sequencing data, first modeled the association between male-fetus Y-chromosome concentration and indicators such as gestational week and maternal BMI. Designed a Graph Attention Network (GAT) to capture nonlinear inter-sample dependencies, trained under a composite loss weighting reconstruction, constraint, diversity, and specificity terms, and quantitatively verified — via significance testing — that the Y-chromosome concentration rises with gestational week while its qualifying time is delayed as BMI increases.</p>
-                    <p><strong>Reinforcement-Learning-Based Timing Optimization:</strong> Formulated "determining the optimal NIPT timing for different BMI cohorts" as a sequential decision problem, building a Proximal Policy Optimization (PPO) Actor-Critic framework with maternal BMI as state, candidate detection timings as actions, and a cost function balancing early/mid/late treatment-window risk against qualifying probability as reward; under a risk-minimization objective it jointly outputs the BMI grouping scheme and each group's recommended timing. Problem 3 further incorporated sequencing read fractions and detection error into the state and reward, with a ReduceLROnPlateau learning-rate schedule improving policy robustness, yielding grouping and timing results more robust to measurement error.</p>
+                    <p><strong>Relationship Modeling &amp; Significance Testing:</strong> Using regional maternal cell-free DNA sequencing data, first modeled the association between male-fetus Y-chromosome concentration and indicators such as gestational week and maternal BMI. Designed a Graph Attention Network (GAT) to capture nonlinear inter-sample dependencies, trained under a composite loss weighting reconstruction, constraint, diversity, and specificity terms, and quantitatively verified — via significance testing — that the Y-chromosome concentration rises with gestational week while its qualifying time is delayed as BMI increases.</p>
+                    <p><strong>Reinforcement-Learning-Based Timing Optimization:</strong> Formulated "determining the optimal NIPT timing for different BMI cohorts" as a sequential decision problem, building a Proximal Policy Optimization (PPO) Actor-Critic framework with maternal BMI as state, candidate detection timings as actions, and a cost function balancing early/mid/late treatment-window risk against qualifying probability as reward; under a risk-minimization objective it jointly outputs the BMI grouping scheme and each group's recommended timing. The study further incorporated sequencing read fractions and detection error into the state and reward, with a ReduceLROnPlateau learning-rate schedule improving policy robustness, yielding grouping and timing results more robust to measurement error.</p>
                     <p><strong>Ensemble-Learning Abnormality Determination:</strong> Addressing the difficulty that female fetuses carry no Y chromosome and must be judged via aneuploidy, built a LightGBM ensemble classifier using Z-scores of chromosomes 13/18/21/X, GC content, read fractions, and BMI as features; to counter the extreme class imbalance from scarce abnormal samples, introduced SMOTE oversampling and Focal Loss reweighting, and performed multi-class determination of trisomy-21/18/13 abnormalities with 0.15 as the decision threshold, finally evaluating performance with ROC-curve metrics.</p>
-                    <p><a href="cumcm-2025.pdf" target="_blank" class="github-link"><i class="fas fa-file-pdf"></i> View Competition Paper (PDF)</a></p>
+                    <p><a href="cumcm-2025.pdf" target="_blank" class="github-link"><i class="fas fa-file-pdf"></i> View Project Paper (PDF)</a></p>
                 </div>
             </div>
         </div>
